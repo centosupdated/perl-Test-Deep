@@ -1,6 +1,6 @@
 Name:           perl-Test-Deep
 Version:        1.127
-Release:        5%{?dist}
+Release:        4%{?dist}
 Summary:        Extremely flexible deep comparison
 License:        GPL+ or Artistic
 URL:            http://search.cpan.org/dist/Test-Deep/
@@ -61,9 +61,6 @@ make test
 %{_mandir}/man3/Test::Deep::NoTest.3*
 
 %changelog
-* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 1.127-5
-- Rebuild with enable hardening (bug #1636329)
-
 * Fri Feb 09 2018 Fedora Release Engineering <releng@fedoraproject.org> - 1.127-4
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
